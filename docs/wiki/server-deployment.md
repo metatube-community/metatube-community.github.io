@@ -6,7 +6,7 @@
 
 二进制文件发布于：
 
-- [GitHub Releases](https://github.com/metatube-community/metatube-server-releases/releases)
+- [GitHub Releases](https://github.com/metatube-community/metatube-sdk-go/releases)
 
 Docker 镜像发布于：
 
@@ -20,7 +20,7 @@ Docker 镜像发布于：
 
 ### 直接部署(★☆☆)
 
-1. 从[Releases](https://github.com/metatube-community/metatube-server-releases/releases)下载最新后端程序。
+1. 从[Releases](https://github.com/metatube-community/metatube-sdk-go/releases)下载最新后端程序。
 2. 使用如下**任意模式**命令运行后端：
 
 - 内存模式：`./metatube-server`
