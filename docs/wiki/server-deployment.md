@@ -59,15 +59,18 @@ docker stop metatube
 docker rm metatube
 ```
 
-### Docker-Compose 部署(★★☆)
+### Docker Compose 部署(★★☆)
 
-> 请确保部署平台已有 Docker、Docker-compose 环境
+> 请确保部署平台已有 Docker、Docker Compose 环境
 
 ```sh
 mkdir metatube-sdk-go && cd metatube-sdk-go
 curl -sL https://raw.githubusercontent.com/metatube-community/metatube-sdk-go/main/deploy/docker-compose.yaml -o docker-compose.yaml
-docker-compose up -d
+docker compose up -d
 ```
+
+> 新版 compose 文件使用 Postgres 19，与旧版（Postgres 15）的 `db` 数据目录不兼容。
+> 从旧版升级时需要先迁移数据，或删除 `db` 目录后重新开始。
 
 ### Raspberry Pi 部署(★★☆)
 
