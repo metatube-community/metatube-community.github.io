@@ -65,7 +65,7 @@ docker rm metatube
 
 ```sh
 mkdir metatube-sdk-go && cd metatube-sdk-go
-curl -sL https://raw.githubusercontent.com/metatube-community/metatube-sdk-go/main/deploy/docker-compose.yaml -o docker-compose.yaml
+curl -sL https://raw.githubusercontent.com/metatube-community/metatube-sdk-go/main/deploy/compose.yaml -o compose.yaml
 docker compose up -d
 ```
 
