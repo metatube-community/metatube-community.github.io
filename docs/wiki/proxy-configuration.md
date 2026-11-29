@@ -28,11 +28,11 @@ export HTTP_PROXY="http://ip:port"
 docker run -e HTTP_PROXY="http://ip:port"
 ```
 
-在 Docker-compose 中配置环境变量：
+在 Docker Compose 中配置环境变量：
 
 请看此[文档](https://docs.docker.com/compose/environment-variables/)。
 
-~~考虑到后端基本通过`docker-compose`部署，可以查看后端部署页面的内容。~~
+~~考虑到后端基本通过`docker compose`部署，可以查看后端部署页面的内容。~~
 
 ## 例子
 
